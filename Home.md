@@ -1,4 +1,4 @@
-Adresa za pristup aplikaciji Monet: http://549926b6ed19.ngrok.io\Monet
+Adresa za pristup aplikaciji Monet: http://549926b6ed19.ngrok.io/Monet/
 
 Adresu je potrebno kopirati i zaljepiti u tražilicu.
 
