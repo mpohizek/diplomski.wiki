@@ -1,6 +1,6 @@
-Adresa za pristup aplikaciji Monet: http://665bc26d42cc.ngrok.io/Monet
+Adresa za pristup aplikaciji Monet: http://0ccd79184e48.ngrok.io/Monet
 
-Valjanost linka do 07.09.2020. 8:00
+Valjanost linka do 07.09.2020. 16:34
 
 Podaci za prijavu u aplikaciju:
 
